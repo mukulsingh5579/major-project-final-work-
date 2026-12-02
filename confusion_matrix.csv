@@ -1,0 +1,7 @@
+,Lying,Sitting,Stairs,Standing,Turning,Walking
+Lying,60,0,0,0,0,0
+Sitting,0,60,0,0,0,0
+Stairs,0,0,60,0,0,0
+Standing,0,0,0,60,0,0
+Turning,0,0,0,0,60,0
+Walking,0,0,0,0,0,60

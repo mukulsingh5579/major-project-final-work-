@@ -1,0 +1,2 @@
+Holdout accuracy on synthetic generated data: 1.0000
+This is a software demonstration result, not real-world or clinical validation.

@@ -1,0 +1,8 @@
+Testing notes
+=============
+The project package includes automated checks in test_project.py.
+Run: python -m unittest test_project.py
+
+Before college submission, also run the Streamlit dashboard locally and test both supplied CSV demos. The current build environment used to prepare this archive may not have Streamlit installed, so a live browser launch is not claimed here.
+
+Synthetic-data metrics are not real-world or clinical validation.
